@@ -1,7 +1,7 @@
 {
   "source_repo": "SamNet-dev/MTProxyMax",
-  "mtproxymax_blob_sha": "892339cd5327542279e21745afa103158d089d27",
-  "mtproxymax_version": "1.5-LTS",
+  "mtproxymax_blob_sha": "934923c7df1880433213a0afade102333bbd2208",
+  "mtproxymax_version": "1.5.1-LTS",
   "telemt_version": "3.5.17",
   "telemt_commit": "66708d2"
 }
